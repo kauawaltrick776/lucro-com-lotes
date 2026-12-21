@@ -38,6 +38,19 @@ ul.check li:before{content:"✓";position:absolute;left:0;top:7px;color:#fff;bac
 details{background:#fff;border:1px solid #CFE3DD;border-radius:8px;padding:16px 18px;margin-bottom:12px}
 summary{font-weight:700;cursor:pointer;color:var(--dark)}
 details p{margin-top:10px}
+.plans{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-items:stretch}
+.plan{background:#fff;border:1px solid #CFE3DD;border-radius:12px;padding:16px;display:flex;flex-direction:column}
+.plan.hot{border:2px solid var(--gold);box-shadow:0 10px 26px rgba(0,0,0,.10)}
+.plan img{width:100%;border-radius:6px;margin-bottom:12px}
+.plan h3{font-size:16px;color:var(--dark);line-height:1.25;margin-bottom:6px}
+.plan .pp{font-size:24px;font-weight:800;color:var(--green);margin:6px 0 10px}
+.plan ul{list-style:none;font-size:13.5px;margin-bottom:14px;flex:1}
+.plan li{padding:4px 0 4px 18px;position:relative}
+.plan li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+.plan .btn{font-size:15px;padding:12px 10px;text-align:center}
+.badge{display:inline-block;background:var(--gold);color:var(--dark);font-size:11px;font-weight:800;padding:2px 8px;border-radius:10px;margin-bottom:8px;align-self:flex-start}
+@media(max-width:1100px){.plans{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.plans{grid-template-columns:1fr}}
 footer{padding:30px 0;font-size:13px;color:#666;text-align:center}
 @media(max-width:820px){.hero{grid-template-columns:1fr}.hero .cover{max-width:320px;margin:0 auto;display:block}h1{font-size:34px}.grid,.pages{grid-template-columns:1fr}}
 </style>
@@ -49,8 +62,8 @@ footer{padding:30px 0;font-size:13px;color:#666;text-align:center}
    <span class="tag">E-BOOK EM PDF • 22 PÁGINAS</span>
    <h1>Compre lotes de leilão com método e revenda no Mercado Livre</h1>
    <p class="lead">O guia prático que mostra, com fórmulas e exemplos em números, como avaliar um lote, calcular o lance máximo, separar os itens, precificar sem esquecer tarifas e montar anúncios que vendem.</p>
-   <a class="btn" href="https://pay.kiwify.com.br/nQxjJAo">Quero o guia</a>
-   <p class="price">Acesso imediato por <b>R$ 69,90</b></p>
+   <a class="btn" href="#planos">Ver os planos</a>
+   <p class="price">Planos a partir de <b>R$ 29,99</b></p>
   </div>
   <img class="cover" src="capa.jpg" alt="Capa do e-book Lucro com Lotes">
  </div>
@@ -86,7 +99,7 @@ footer{padding:30px 0;font-size:13px;color:#666;text-align:center}
 
 <section>
  <div class="wrap">
-  <h2>Veja algumas páginas por dentro</h2>
+  <h2>Veja algumas páginas do Lucro com Lotes por dentro</h2>
   <div class="pages">
    <img src="p9.jpg" alt="Página com o exemplo de cálculo do lance máximo">
    <img src="p12.jpg" alt="Página sobre precificação no Mercado Livre">
@@ -95,20 +108,26 @@ footer{padding:30px 0;font-size:13px;color:#666;text-align:center}
  </div>
 </section>
 
-<section class="offer" id="comprar">
+<section class="alt" id="planos">
  <div class="wrap">
-  <h2>Lucro com Lotes</h2>
-  <p>E-book em PDF, 22 páginas, acesso imediato após a confirmação do pagamento</p>
-  <div class="big">R$ 69,90</div>
-  <p style="margin-bottom:26px">Pagamento seguro pela Kiwify</p>
-  <a class="btn" id="btn-comprar" href="https://pay.kiwify.com.br/nQxjJAo">Comprar agora</a>
+  <h2>Escolha o seu plano</h2>
+  <p style="margin:-10px 0 24px">Todos os materiais são digitais, com acesso pela área de membros da Kiwify logo após a confirmação do pagamento.</p>
+  <div class="plans">
+  <div class="plan"><img src="capa_kit.jpg" alt="Capa Kit Primeiro Lote"><h3>Kit Primeiro Lote</h3><div class="pp">R$ 29,99</div><ul><li>Roteiro em 7 passos (PDF)</li><li>Checklists do leilão</li><li>Calculadora de Lance Máximo (Excel)</li></ul><a class="btn" href="https://pay.kiwify.com.br/A5i0pkr">Comprar</a></div>
+  <div class="plan"><img src="capa.jpg" alt="Capa Lucro com Lotes"><h3>Lucro com Lotes</h3><div class="pp">R$ 69,90</div><ul><li>Guia completo (22 páginas)</li><li>Fórmula do lance máximo</li><li>Precificação e anúncios</li><li>Checklists e modelos</li></ul><a class="btn" href="https://pay.kiwify.com.br/nQxjJAo">Comprar</a></div>
+  <div class="plan"><img src="capa_pro.jpg" alt="Capa Anúncios e Precificação Pro"><h3>Anúncios e Precificação Pro</h3><div class="pp">R$ 179,99</div><ul><li>Guia avançado (17 páginas)</li><li>Modelos de título, descrição e resposta</li><li>Fórmula completa de preço</li><li>Planilha Precificação Pro (Excel)</li></ul><a class="btn" href="https://pay.kiwify.com.br/9LtiARb">Comprar</a></div>
+  <div class="plan hot"><span class="badge">MAIS COMPLETO</span><img src="capa_operacao.jpg" alt="Capa Programa Completo"><h3>Programa Completo</h3><div class="pp">R$ 599,00</div><ul><li>Os 4 guias: Kit, Lucro com Lotes, Pro e Operação e Escala</li><li>4 planilhas Excel</li><li>Controle de lotes, estoque e fluxo de caixa</li></ul><a class="btn" href="https://pay.kiwify.com.br/uD4SPrx">Comprar</a></div>
+  <div class="plan"><span class="badge">COLEÇÃO TOTAL</span><img src="capa_categorias.jpg" alt="Capa Pacote Master"><h3>Pacote Master</h3><div class="pp">R$ 1.499,00</div><ul><li>Tudo do Programa Completo</li><li>Manual por Categorias (10 tipos de produto)</li><li>Plano de 90 dias</li><li>Biblioteca de Mensagens de atendimento</li></ul><a class="btn" href="https://pay.kiwify.com.br/A0GPSdy">Comprar</a></div>
+  </div>
  </div>
 </section>
 
 <section class="alt">
  <div class="wrap">
   <h2>Perguntas frequentes</h2>
-  <details><summary>Como recebo o e-book?</summary><p>Depois da confirmação do pagamento, você recebe por e-mail o acesso à área de membros, onde o PDF fica disponível para leitura e download.</p></details>
+  <details><summary>Como recebo os materiais?</summary><p>Depois da confirmação do pagamento, você recebe por e-mail o acesso à área de membros, onde os PDFs e as planilhas ficam disponíveis para download.</p></details>
+  <details><summary>Qual plano escolher?</summary><p>Se você nunca comprou um lote, comece pelo Kit Primeiro Lote ou pelo Lucro com Lotes. Se já vende e quer melhorar margem e anúncios, o Anúncios e Precificação Pro. Se quer organizar a operação inteira, o Programa Completo. O Pacote Master reúne todos os materiais.</p></details>
+  <details><summary>As planilhas funcionam no celular ou no Google Planilhas?</summary><p>Sim. São arquivos Excel (.xlsx) que abrem no Excel, no Google Planilhas e no LibreOffice.</p></details>
   <details><summary>Preciso ter experiência com leilões?</summary><p>Não. O guia começa do zero, explicando os tipos de lote e cada etapa do processo.</p></details>
   <details><summary>O guia garante lucro?</summary><p>Não. É um material educativo. O resultado depende do lote que você compra, da sua triagem e da sua disciplina com os números. O guia entrega o método e as ferramentas para você tomar decisões melhores.</p></details>
   <details><summary>Tenho garantia?</summary><p>Sim. Você tem 7 dias para pedir o reembolso pela própria Kiwify, conforme o direito de arrependimento do Código de Defesa do Consumidor.</p></details>
